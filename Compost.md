@@ -1,0 +1,5 @@
+[Compost](https://texasgardenmaterials.com/product/manure-compost-premium/) manure-based compost is mature and tested. It is made from animal manure as the nitrogen source and sawdust as the carbon source. The manure is mainly poultry manure due to local sourcing. This product is blended to the proper ratio of carbon to nitrogen and allowed to start the composting process. Through proper time and temperature intervals, the pile is tossed and composted until maturity is reached. It is great for garden beds or garden amendments.
+
+Garden bed top dressing: apply around ½ to 1 inch evenly over the existing garden to amend the soil.
+Lawn top dressing: apply between ¼ and ½ inch evenly, working it down into the grass and watering it in.
+New sod installation: apply between ¼ to ½ inch evenly and till in.
